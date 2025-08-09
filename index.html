@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Midterm POST Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="/submit_form" method="POST">
+    <h1>Developer Registration Form</h1>
+        <label>First Name:</label>
+        <input type="text" name="first_name" required><br><br>
+
+        <label>Last Name:</label>
+        <input type="text" name="last_name"  required><br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female<br><br>
+
+        <label>Development Specialization:</label>
+        <div class="inline">
+            <label><input type="checkbox" name="specialization" value="Frontend"> Frontend</label>
+            <label><input type="checkbox" name="specialization" value="Backend"> Backend</label>
+            <label><input type="checkbox" name="specialization" value="Full Stack"> Full Stack</label>
+            <label><input type="checkbox" name="specialization" value="Database"> Database</label>
+            <label><input type="checkbox" name="specialization" value="DevOps"> DevOps</label>
+        </div><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required><br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob"><br><br>
+
+        <label>Country:</label>
+        <select name="country" style="width: 700px;">
+            <option value="Philippines">Philippines</option>
+            <option value="USA">USA</option>
+            <option value="Japan">Japan</option>
+        </select><br><br>
+
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
